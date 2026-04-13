@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempero da Ika | Melhor Comida da Região</title>
+    <meta name="description" content="Faça seu pedido no Tempero da Ika. A melhor comida da região! Marmitex, sucos naturais, bebidas e sobremesas.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <span>Tempero da Ika</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Início</a>
+            <a href="#menu">Cardápio</a>
+            <a href="#about">Sobre nós</a>
+        </div>
+        <a href="#order" class="btn-primary" id="nav-order-btn">Pedir Agora</a>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">🍽️ Os cardápios variam todos os dias!</div>
+            <h1>A Melhor Comida<br><span class="highlight">Da Região</span></h1>
+            <p>Sabor de comida caseira, feita com amor e ingredientes selecionados todos os dias. Encomende agora e receba quentinho!</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary lg"><i class="fa-solid fa-book-open"></i> Ver Cardápio</a>
+                <a href="#order" class="btn-secondary lg">Fazer Pedido</a>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <img src="./assets/tempero_hero_1775497404485.png" alt="Deliciosa Refeição Tempero da Ika" class="hero-img">
+            <div class="floating-badge badge-1">
+                <div class="icon">⭐</div>
+                <div class="text">
+                    <strong>4.9/5</strong>
+                    <span>Avaliações</span>
+                </div>
+            </div>
+            <div class="floating-badge badge-2">
+                <div class="icon">🛵</div>
+                <div class="text">
+                    <strong>Entrega</strong>
+                    <span>Rápida</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="menu" class="menu-section">
+            <div class="section-title">
+                <h2>Nosso <span class="highlight">Cardápio</span></h2>
+                <p>Nossos pratos mudam diariamente para garantir a maior variedade e frescor!</p>
+            </div>
+
+            <!-- Tabs/Filters for Menu -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="marmitex">Marmitex</button>
+                <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+                <button class="filter-btn" data-filter="sobremesas">Sobremesas</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Marmitex Items -->
+                <div class="menu-item" data-category="marmitex">
+                    <div class="item-img-placeholder">
+                        <i class="fa-solid fa-bowl-food"></i>
+                        <div class="tag">Marmitex P</div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3>Tamanho P</h3>
+                            <span class="price">R$ 20,00</span>
+                        </div>
+                        <p>A porção ideal para matar a fome com aquele tempero caseiro.</p>
+                        <button class="add-to-cart" data-name="Marmitex P" data-price="20.00">
+                            <i class="fa-solid fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-item popular" data-category="marmitex">
+                    <div class="popular-badge">Mais Pedido</div>
+                    <div class="item-img-placeholder">
+                        <i class="fa-solid fa-bowl-food"></i>
+                        <div class="tag">Marmitex M</div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3>Tamanho M</h3>
+                            <span class="price">R$ 22,00</span>
+                        </div>
+                        <p>O tamanho perfeito para uma refeição completa e deliciosa.</p>
+                        <button class="add-to-cart" data-name="Marmitex M" data-price="22.00">
+                            <i class="fa-solid fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="marmitex">
+                    <div class="item-img-placeholder">
+                        <i class="fa-solid fa-bowl-food"></i>
+                        <div class="tag">Marmitex G</div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3>Tamanho G</h3>
+                            <span class="price">R$ 24,00</span>
+                        </div>
+                        <p>Para quem tem bastante fome. Muito espaço, muito sabor!</p>
+                        <button class="add-to-cart" data-name="Marmitex G" data-price="24.00">
+                            <i class="fa-solid fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="bebidas">
+                    <img src="./assets/natural_juice_1775497423032.png" alt="Suco Natural" class="menu-real-img">
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3>Sucos Naturais</h3>
+                            <span class="price">R$ 12,00</span>
+                        </div>
+                        <p>Laranja, Maracujá, Limão, Abacaxi com Hortelã. Refrescantes!</p>
+                        <button class="add-to-cart" data-name="Suco Natural" data-price="12.00">
+                            <i class="fa-solid fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="bebidas">
+                    <div class="item-img-placeholder blue-tint">
+                        <i class="fa-solid fa-bottle-water"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3>Água Mineral</h3>
+                            <span class="price">R$ 5,00</span>
+                        </div>
+                        <p>Água mineral com ou sem gás super gelada.</p>
+                        <button class="add-to-cart" data-name="Água Mineral" data-price="5.00">
+                            <i class="fa-solid fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="sobremesas">
+                    <img src="./assets/tempero_dessert_1775497441690.png" alt="Sobremesa" class="menu-real-img">
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3>Sobremesas do Dia</h3>
+                            <span class="price">R$ 10,00</span>
+                        </div>
+                        <p>Pudim, mousse e bolos variados para adoçar o seu dia.</p>
+                        <button class="add-to-cart" data-name="Sobremesa do Dia" data-price="10.00">
+                            <i class="fa-solid fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Section -->
+        <section id="order" class="order-section">
+            <div class="cart-container">
+                <div class="cart-header">
+                    <h2><i class="fa-solid fa-cart-shopping"></i> Seu Pedido</h2>
+                    <span class="item-count" id="cart-count">0 itens</span>
+                </div>
+                <div class="cart-items" id="cart-items">
+                    <div class="empty-cart">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <p>Seu carrinho está vazio.<br>Adicione delícias do cardápio!</p>
+                    </div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <h3 id="total-price">R$ 0,00</h3>
+                    </div>
+                    <button class="btn-checkout" id="checkout-btn" disabled>
+                        <i class="fa-brands fa-whatsapp"></i> Finalizar no WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2><i class="fa-solid fa-utensils"></i> Tempero da Ika</h2>
+                <p>O melhor sabor da região entregue direto na sua casa!</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Contato & Funcionamento</h3>
+                <p><i class="fa-regular fa-clock"></i> Seg a Sáb: 11h às 15h</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (00) 90000-0000</p>
+                <p><i class="fa-solid fa-location-dot"></i> Sua Cidade - Região</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tempero da Ika. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
